@@ -1,37 +1,35 @@
-# Logical Reasoning Capabilities of LLMs in Uzbek Language
+# My Research: Logical Reasoning in Uzbek LLMs
 
-## Project Overview
-This research project focuses on evaluating and improving the **logical reasoning accuracy** of Large Language Models (LLMs) for the Uzbek language. Uzbek, as an agglutinative and low-resource language, presents unique challenges for standard Transformer architectures, particularly in maintaining contextual logic and syllogistic reasoning.
+## About the Project
+I am a CSE student at INHA University in Tashkent (Class of 2028). This repository is the central hub for my research on **logical reasoning capabilities** of Large Language Models within the context of the Uzbek language.
 
-**Author:** [Your Name]  
-**Institution:** INHA University in Tashkent (IUT)  
-**Status:** Pre-computation / Foundation Phase (2026-2028)
+As a native speaker and a future researcher, I’ve noticed a significant "reasoning gap" when models switch from English to Uzbek. My goal is to investigate why this happens and how we can improve logical consistency in low-resource, agglutinative languages.
 
-## Research Objectives
-1.  **Benchmark Development:** Create a curated dataset of logical tasks (deduction, induction, and common sense) specifically for the Uzbek linguistic context.
-2.  **Gap Analysis:** Quantify the "reasoning gap" between English and Uzbek outputs within the same model (e.g., Llama-3, GPT-4o).
-3.  **Tokenization Impact:** Investigate how sub-word tokenization affects the logical coherence of complex Uzbek sentences.
+## My Research Questions
+1.  **Why** do state-of-the-art models (like GPT-4 or Llama-3) lose logical coherence when prompted in Uzbek?
+2.  **How** does the unique structure of the Uzbek language (suffixes and word formation) affect the model's internal "Chain-of-Thought"?
+3.  **Can I** create a specialized benchmark to accurately measure "common sense" and deductive logic in a local cultural context?
 
-## Current Roadmap
-- [ ] **Phase 1: Foundation (Current)** - Literature review and deep learning fundamentals.
-- [ ] **Phase 2: Data Collection** - Gathering Uzbek linguistic corpora and logic-test translation.
-- [ ] **Phase 3: Experimentation** - Benchmarking SOTA models and analyzing failure modes.
-- [ ] **Phase 4: Publication** - Documentation of findings for Senior Project and conference submission.
+## My Roadmap (2026-2028)
+- [x] **Phase 0: Infrastructure Setup** - Setting up this repo and my research environment.
+- [ ] **Phase 1: Deep Dive (Summer 2026)** - Mastering Deep Learning fundamentals and NLP basics through UzCard Academy and Stanford courses.
+- [ ] **Phase 2: Data & Benchmarking (2027)** - Developing my own dataset of logical tasks in Uzbek.
+- [ ] **Phase 3: Experimentation** - Fine-tuning models and analyzing where they fail.
+- [ ] **Phase 4: Thesis & Publication (2028)** - Finalizing my findings for my Senior Project and PhD applications.
 
-## Methodology (Preliminary)
-We adopt a **Skeptical Auditor** approach to model outputs, focusing on:
-*   Chain-of-Thought (CoT) consistency.
-*   Morphological awareness in logical derivations.
-*   Resistance to western-centric logical biases.
+## My Learning Stack
+*   **Languages:** Python, SQL
+*   **Frameworks:** PyTorch, Hugging Face Transformers
+*   **Methodology:** Skeptical auditing of AI outputs, formal logic, and linguistic analysis.
 
 ## Repository Structure
-*   `/literature`: Annotated bibliography and paper summaries.
-*   `/benchmarks`: (Upcoming) Logic tests and datasets.
-*   `/scripts`: Python scripts for data cleaning and model inference.
-*   `/notes`: Research logs and theoretical observations.
-
-## How to Cite
-*(This section will be updated upon first preprint publication)*
+*   `/literature`: My summaries and notes on the papers I've read.
+*   `/notes`: My weekly research log and "aha!" moments.
+*   `/benchmarks`: (In progress) My custom logic tests for Uzbek.
+*   `/scripts`: My code for experiments and data cleaning.
 
 ---
-*This is an undergraduate research project. Feedback and academic collaboration are welcome.*
+**Contact Me:**
+If you are interested in Uzbek NLP or Low-Resource LLM research, feel free to reach out. I am open to academic discussions and collaboration.
+
+*Current Target: Preparing for my education at UzCard Academy (Summer 2026).*
