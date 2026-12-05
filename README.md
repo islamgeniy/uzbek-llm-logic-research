@@ -1,35 +1,35 @@
-# My Research: Logical Reasoning in Uzbek LLMs
+# Logical Reasoning in Uzbek LLMs
 
-## About the Project
-I am a CSE student at INHA University in Tashkent (Class of 2028). This repository is the central hub for my research on **logical reasoning capabilities** of Large Language Models within the context of the Uzbek language.
+## About the project
+I am a junior Computer Science and Engineering student at INHA University in Tashkent (Class of 2028). This repository holds my ongoing research on how Large Language Models handle deductive, causal, and commonsense reasoning in Uzbek.
 
-As a native speaker and a future researcher, I’ve noticed a significant "reasoning gap" when models switch from English to Uzbek. My goal is to investigate why this happens and how we can improve logical consistency in low-resource, agglutinative languages.
+As a native Uzbek speaker, I keep running into a sharp drop in logical coherence when prompting models in Uzbek compared to English. Recent benchmarks such as [UzLiB](https://huggingface.co/datasets/tahrirchi/uzlib), [TUMLU](https://arxiv.org/abs/2502.11020), and [UzBLiMP](https://arxiv.org/abs/2612.01807) test grammar, morphosyntax, and school-curriculum knowledge, yet multi-step logical inference in Uzbek remains largely unmeasured. My goal is to isolate why this reasoning gap happens in an agglutinative, low-resource language and test practical ways to narrow it.
 
-## My Research Questions
-1.  **Why** do state-of-the-art models (like GPT-4 or Llama-3) lose logical coherence when prompted in Uzbek?
-2.  **How** does the unique structure of the Uzbek language (suffixes and word formation) affect the model's internal "Chain-of-Thought"?
-3.  **Can I** create a specialized benchmark to accurately measure "common sense" and deductive logic in a local cultural context?
+## Research questions
+1. Why do current frontier and open-weight models (including GPT-4o, o-series, Claude, Gemini, DeepSeek-R1, Qwen3, and Llama 3.3) lose deductive accuracy when the same premises are stated in Uzbek instead of English?
+2. How do Uzbek's stacked suffixes (case, possession, negation, and conditionals such as `-maslik` or `-gani uchun`) and parallel scripts (Latin and Cyrillic) fragment subword tokenization and disrupt multi-step inference?
+3. When reasoning models generate explicit `<think>` traces, when does native Uzbek Chain-of-Thought help, and when does pivoting through English work better across formal logic vs. local cultural commonsense?
 
-## My Roadmap (2026-2028)
-- [x] **Phase 0: Infrastructure Setup** - Setting up this repo and my research environment.
-- [ ] **Phase 1: Deep Dive (Summer 2026)** - Mastering Deep Learning fundamentals and NLP basics through UzCard Academy and Stanford courses.
-- [ ] **Phase 2: Data & Benchmarking (2027)** - Developing my own dataset of logical tasks in Uzbek.
-- [ ] **Phase 3: Experimentation** - Fine-tuning models and analyzing where they fail.
-- [ ] **Phase 4: Thesis & Publication (2028)** - Finalizing my findings for my Senior Project and PhD applications.
+## Roadmap (2026-2028)
+- [x] **Phase 0: Repository and environment setup (Spring 2026)** - Initial repository structure and local workspace setup.
+- [x] **Phase 1: Foundations and literature survey (Summer - Fall 2026)** - Coursework in deep learning and NLP fundamentals, plus a structured survey of Uzbek/Turkic benchmarks, tokenizer disparity, and multilingual Chain-of-Thought research.
+- [ ] **Phase 2: Benchmark design and data collection (2027, in progress)** - Creating a self-contained Uzbek logic dataset covering syllogisms, negation scope, relational puzzles, and cultural commonsense across Latin and Cyrillic scripts, paired with English controls.
+- [ ] **Phase 3: Evaluation and model adaptation (2027)** - Comparing native Uzbek CoT against English-pivoted reasoning, correlating subword fertility with logical failure modes, and testing lightweight LoRA / RL post-training on open-weight models.
+- [ ] **Phase 4: Senior thesis and publication (2028)** - Releasing the dataset, evaluation suite, and error analysis for my IUT Senior Project and graduate school applications.
 
-## My Learning Stack
-*   **Languages:** Python, SQL
-*   **Frameworks:** PyTorch, Hugging Face Transformers
-*   **Methodology:** Skeptical auditing of AI outputs, formal logic, and linguistic analysis.
+## Tools and methods
+* **Stack:** Python, SQL, PyTorch, Hugging Face (`transformers`, `datasets`, `tokenizers`)
+* **Evaluation:** Zero-shot and CoT prompting (`Native-CoT` vs. `EN-CoT`), reasoning trace inspection, tokenizer fertility analysis across Latin and Cyrillic scripts, and formal auditing of failure cases
 
-## Repository Structure
-*   `/literature`: My summaries and notes on the papers I've read.
-*   `/notes`: My weekly research log and "aha!" moments.
-*   `/benchmarks`: (In progress) My custom logic tests for Uzbek.
-*   `/scripts`: My code for experiments and data cleaning.
+## Repository structure
+* [`literature/review.md`](literature/review.md) - Paper summaries, methodology notes, and open gaps for Uzbek logical reasoning.
+* [`benchmarks/`](benchmarks/) - Pilot tasks and schema work for the Uzbek logic benchmark (in progress).
+* [`notes/`](notes/) - Research log, hypotheses, and experiment notes.
+* [`scripts/`](scripts/) - Data processing and model evaluation scripts.
 
 ---
-**Contact Me:**
-If you are interested in Uzbek NLP or Low-Resource LLM research, feel free to reach out. I am open to academic discussions and collaboration.
 
-*Current Target: Preparing for my education at UzCard Academy (Summer 2026).*
+**Contact**  
+If you work on Uzbek NLP, Turkic language models, or multilingual reasoning, feel free to reach out. I am always open to academic discussions and collaboration.
+
+*Current focus (Winter 2026/2027): Designing pilot deductive and commonsense logic tasks for Phase 2.*
